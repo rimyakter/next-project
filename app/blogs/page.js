@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 export default function Blogs() {
@@ -18,8 +19,7 @@ export default function Blogs() {
       <ul>
         {blogs.map((blog) => (
           <li key={blog.id}>
-            <h3>{blog.title}</h3>
-            <p>{blog.content}</p>
+            <Link href={`/blogs/${blog.id}`}>{blog.title}</Link>
           </li>
         ))}
       </ul>
