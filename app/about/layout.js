@@ -1,6 +1,11 @@
 import Link from "next/link";
 import React from "react";
 
+export const metadata = {
+  title: "About Us",
+  description: "This is the about page",
+};
+
 export default function AboutLayout({ children }) {
   return (
     <div className="mt-5">

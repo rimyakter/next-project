@@ -8,7 +8,9 @@ export default function Mission() {
     <main className="mt-10">
       <div>This is mission page.</div>
 
-      <Image src={img} alt="Image" />
+      <div className="w-50">
+        <Image src={img} alt="Image" />
+      </div>
 
       <Button />
     </main>
